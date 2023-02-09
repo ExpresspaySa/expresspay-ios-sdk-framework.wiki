@@ -6,5 +6,5 @@ The Wiki consists of sections:
 - [Setup](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Setup)
 - [Adapters](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Adapters)
 - [Models](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Models)
-
+- [Quick Card Payment](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/Express-Quick-Card-Payment)
 > Please, read the [ExpressPay iOS SDK Homepage](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework), before reading the Wiki.
