@@ -1,4 +1,4 @@
-This page describes the Akurateco iOS SDK Setup guide.
+This page describes the ExpressPay iOS SDK Setup guide.
 
 ## 1. Info Setup
 
@@ -14,17 +14,17 @@ Where to get this information? Follow the [introduction guide](https://github.co
 
 ## 2. iOS Setup
 
-The Akurateco iOS SDK credentials are the mirror of the Payment Platform fields. See above.
+The ExpressPay iOS SDK credentials are the mirror of the Payment Platform fields. See above.
 
 1. Call the SDK initialization in the `AppDelegate`:
 
 ```swift
 func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
     ...
-    let credentials = AkuratecoCredential(clientKey: "merchant-client-key",
+    let credentials = ExpressPayCredential(clientKey: "merchant-client-key",
                                           clientPass: "merchant-client-pass",
                                           paymentUrl: "merchant-payment-url")
-    AkuratecoSDK.config(credentials)
+    ExpressPaySDK.config(credentials)
     ...
 }
 ```

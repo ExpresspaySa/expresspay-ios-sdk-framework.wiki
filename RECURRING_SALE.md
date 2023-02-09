@@ -1,4 +1,4 @@
-This page describes the Akurateco iOS SDK RECURRING_SALE Adapter.
+This page describes the ExpressPay iOS SDK RECURRING_SALE Adapter.
 
 ## Overview
 
@@ -17,14 +17,14 @@ RECURRING_SALE request has same logic as SALE request, the only difference is th
  * @param payerEmail customer’s email. String up to 256 characters.
  * @param cardNumber the credit card number.
  * @param auth indicates that transaction must be only authenticated, but not captured.
- * @param callback the [AkuratecoSaleCallback].
+ * @param callback the [ExpressPaySaleCallback].
  */
-func execute(order: AkuratecoOrderProtocol,
-             options: AkuratecoRecurringOptions,
+func execute(order: ExpressPayOrderProtocol,
+             options: ExpressPayRecurringOptions,
              payerEmail: String,
              cardNumber: String,
              auth: Bool,
-             callback: @escaping AkuratecoSaleCallback) -> URLSessionDataTask
+             callback: @escaping ExpressPaySaleCallback) -> URLSessionDataTask
 ```
 
 2. The RECURRING_SALE Adapter operation method based on the hash data:
@@ -33,24 +33,24 @@ func execute(order: AkuratecoOrderProtocol,
 /**
  * @param hash special signature to validate your request to payment platform.
  * @param auth indicates that transaction must be only authenticated, but not captured.
- * @param callback the [AkuratecoSaleCallback].
+ * @param callback the [ExpressPaySaleCallback].
  */
-func execute(order: AkuratecoOrderProtocol,
-             options: AkuratecoRecurringOptions,
+func execute(order: ExpressPayOrderProtocol,
+             options: ExpressPayRecurringOptions,
              hash: String,
              auth: Bool,
-             callback: @escaping AkuratecoSaleCallback) -> URLSessionDataTask
+             callback: @escaping ExpressPaySaleCallback) -> URLSessionDataTask
 ```
 
 Response from Payment Platform is the same as by SALE command, except for the value of the difference parameter "action=RECURRING_SALE".
 
-3. The `AkuratecoSaleCallback` results:
+3. The `ExpressPaySaleCallback` results:
 
 | Result | Description |
 |-|-|
-| `AkuratecoSaleResult.success` | success result. |
-| `AkuratecoSaleResult.decline` | result with the decline reason. |
-| `AkuratecoSaleResult.recurring` | result with the recurring parameters. |
-| `AkuratecoSaleResult.secure3D` | result with the redirect parameters. |
+| `ExpressPaySaleResult.success` | success result. |
+| `ExpressPaySaleResult.decline` | result with the decline reason. |
+| `ExpressPaySaleResult.recurring` | result with the recurring parameters. |
+| `ExpressPaySaleResult.secure3D` | result with the redirect parameters. |
 
 #### [Go to SALE](https://github.com/akurateco/akurateco-ios-sdk/wiki/SALE)

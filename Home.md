@@ -1,4 +1,4 @@
-Welcome to the Akurateco iOS SKD Wiki.
+Welcome to the ExpressPay iOS SKD Wiki.
 
 The Wiki consists of sections:
 
@@ -7,4 +7,4 @@ The Wiki consists of sections:
 - [Adapters](https://github.com/akurateco/akurateco-ios-sdk/wiki/Adapters)
 - [Models](https://github.com/akurateco/akurateco-ios-sdk/wiki/Models)
 
-> Please, read the [Akurateco iOS SDK Homepage](https://github.com/akurateco/akurateco-ios-sdk), before reading the Wiki.
+> Please, read the [ExpressPay iOS SDK Homepage](https://github.com/akurateco/akurateco-ios-sdk), before reading the Wiki.

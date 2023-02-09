@@ -1,4 +1,4 @@
-This page describes the Akurateco iOS SDK CAPTURE Adapter.
+This page describes the ExpressPay iOS SDK CAPTURE Adapter.
 
 ## Overview
 
@@ -18,13 +18,13 @@ Hold funds will be transferred to Merchants account.
  * @param payerEmail customer’s email. String up to 256 characters.
  * @param cardNumber the credit card number.
  * @param amount the amount for capture. Only one partial capture is allowed. Numbers in the form XXXX.XX (without leading zeros).
- * @param callback the [AkuratecoCaptureCallback].
+ * @param callback the [ExpressPayCaptureCallback].
  */
 func execute(transactionId: String,
              payerEmail: String,
              cardNumber: String,
              amount: Double?,
-             callback: @escaping AkuratecoCaptureCallback) -> URLSessionDataTas
+             callback: @escaping ExpressPayCaptureCallback) -> URLSessionDataTas
 ```
 
 2. The CAPTURE Adapter operation method based on the hash data:
@@ -33,19 +33,19 @@ func execute(transactionId: String,
  * @param transactionId transaction ID in the Payment Platform. UUID format value.
  * @param hash special signature to validate your request to payment platform.
  * @param amount the amount for capture. Only one partial capture is allowed. Numbers in the form XXXX.XX (without leading zeros).
- * @param callback the [AkuratecoCaptureCallback].
+ * @param callback the [ExpressPayCaptureCallback].
  */
 func execute(transactionId: String,
              hash: String,
              amount: Double?,
-             callback: @escaping AkuratecoCaptureCallback) -> URLSessionDataTask
+             callback: @escaping ExpressPayCaptureCallback) -> URLSessionDataTask
 ```
  
-3. The `AkuratecoCaptureCallback` results:
+3. The `ExpressPayCaptureCallback` results:
 
 | Result | Description |
 |-|-|
-| `AkuratecoCaptureResult.success` | success result. |
-| `AkuratecoCaptureResult.decline` | result with the decline reason. |
+| `ExpressPayCaptureResult.success` | success result. |
+| `ExpressPayCaptureResult.decline` | result with the decline reason. |
 
 #### [Go to CREDITVOID](https://github.com/akurateco/akurateco-ios-sdk/wiki/CREDITVOID)

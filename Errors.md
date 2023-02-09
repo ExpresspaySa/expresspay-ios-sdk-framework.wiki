@@ -1,13 +1,13 @@
-This page describes the Akurateco iOS SDK Error Models.
+This page describes the ExpressPay iOS SDK Error Models.
 
-### 1. `AkuratecoError`
+### 1. `ExpressPayError`
 
 | Field | Description |
 |-|-|
-| result | Always `AkuratecoResult.error` |
+| result | Always `ExpressPayResult.error` |
 | code | Error code |
 | message | Error message |
-| exactErrors | List of the `AkuratecoExactError` |
+| exactErrors | List of the `ExpressPayExactError` |
 
 ### 2. Error Codes
 

@@ -1,4 +1,4 @@
-This page describes the Akurateco iOS SDK CREDITVOID Adapter.
+This page describes the ExpressPay iOS SDK CREDITVOID Adapter.
 
 ## Overview
 
@@ -20,13 +20,13 @@ CREDITVOID request is used to complete both REFUND and REVERSAL transactions:
  * @param payerEmail customer’s email. String up to 256 characters.
  * @param cardNumber the credit card number.
  * @param amount the amount for capture. Only one partial capture is allowed. Numbers in the form XXXX.XX (without leading zeros).
- * @param callback the [AkuratecoCreditvoidCallback].
+ * @param callback the [ExpressPayCreditvoidCallback].
  */
 func execute(transactionId: String,
              payerEmail: String,
              cardNumber: String,
              amount: Double?,
-             callback: @escaping AkuratecoCreditvoidCallback) -> URLSessionDataTask
+             callback: @escaping ExpressPayCreditvoidCallback) -> URLSessionDataTask
 ```
 
 2. The CREDITVOID Adapter operation method based on the hash data:
@@ -35,18 +35,18 @@ func execute(transactionId: String,
  * @param transactionId transaction ID in the Payment Platform. UUID format value.
  * @param hash special signature to validate your request to payment platform.
  * @param amount the amount for capture. Only one partial capture is allowed. Numbers in the form XXXX.XX (without leading zeros).
- * @param callback the [AkuratecoCreditvoidCallback].
+ * @param callback the [ExpressPayCreditvoidCallback].
  */
 func execute(transactionId: String,
              hash: String,
              amount: Double?,
-             callback: @escaping AkuratecoCreditvoidCallback) -> URLSessionDataTask
+             callback: @escaping ExpressPayCreditvoidCallback) -> URLSessionDataTask
 ```
  
-3. The `AkuratecoCreditvoidCallback` results:
+3. The `ExpressPayCreditvoidCallback` results:
 
 | Result | Description |
 |-|-|
-| `AkuratecoCreditvoidResult.success` | success result. |
+| `ExpressPayCreditvoidResult.success` | success result. |
 
 #### [Go to GET_TRANS_STATUS](https://github.com/akurateco/akurateco-ios-sdk/wiki/GET_TRANS_STATUS)

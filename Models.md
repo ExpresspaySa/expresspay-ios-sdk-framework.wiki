@@ -1,8 +1,8 @@
-This page describes the Akurateco iOS SDK Models.
+This page describes the ExpressPay iOS SDK Models.
 
 ## Response
 
-### 1. `AkuratecoResponse`
+### 1. `ExpressPayResponse`
 
 | Case | Description |
 |-|-|
@@ -10,17 +10,17 @@ This page describes the Akurateco iOS SDK Models.
 | error | The custom error result callback. |
 | failure | The unhandled exception callback. |
 
-### 2. `AkuratecoResult`
+### 2. `ExpressPayResult`
 
 Basically, it is a `enum` with the different types of a result model inside. 
 
-### 3. `AkuratecoError`
+### 3. `ExpressPayError`
 
 The payment error data model. [Read more about errors](https://github.com/akurateco/akurateco-ios-sdk/wiki/Errors).
 
 ## Request
 
-### 1. `AkuratecoCard`
+### 1. `ExpressPayCard`
 
 | Field | Description |
 |-|-|
@@ -33,21 +33,21 @@ Before the request, a card will be automatically validated and formatted.
 
 To use the testing environment, please use [test cards](https://github.com/akurateco/akurateco-ios-sdk/wiki/Testing).
 
-### 2. `AkuratecoRecurringOptions`
+### 2. `ExpressPayRecurringOptions`
 
 | Field | Description |
 |-|-|
 | firstTransactionId | Transaction ID of the primary transaction in the Payment Platform. UUID format value. |
 | token | Value obtained during the primary transaction. UUID format value. |
 
-### 3. `AkuratecoSaleOptions`
+### 3. `ExpressPaySaleOptions`
 
 | Field | Description |
 |-|-|
 | channelId | Payment channel (Sub-account). String up to 16 characters. |
 | recurringInit | Initialization of the transaction with possible following recurring. |
 
-### 4. `AkuratecoOrder`
+### 4. `ExpressPayOrder`
 
 | Field | Description |
 |-|-|
@@ -56,7 +56,7 @@ To use the testing environment, please use [test cards](https://github.com/akura
 | description | Description of the transaction (product name). String up to 1024 characters. |
 | currency | The currency. 3-letter code. |
 
-### 5. `AkuratecoPayer`
+### 5. `ExpressPayPayer`
 
 | Field | Description |
 |-|-|
@@ -69,9 +69,9 @@ To use the testing environment, please use [test cards](https://github.com/akura
 | email | Customer’s email. String up to 256 characters. |
 | phone | Customer’s phone. String up to 32 characters. |
 | ip | IP-address of the Customer. XXX.XXX.XXX.XXX. |
-| options | The optional `AkuratecoPayerOptions`. |
+| options | The optional `ExpressPayPayerOptions`. |
 
-### 6. `AkuratecoPayerOptions`
+### 6. `ExpressPayPayerOptions`
 
 | Field | Description |
 |-|-|

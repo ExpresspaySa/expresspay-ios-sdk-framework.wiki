@@ -1,4 +1,4 @@
-This page describes the Akurateco iOS SDK GET_TRANS_DETAILS Adapter.
+This page describes the ExpressPay iOS SDK GET_TRANS_DETAILS Adapter.
 
 ## Overview
 
@@ -15,12 +15,12 @@ Gets all history of transactions by the order.
  * @param transactionId transaction ID in the Payment Platform. UUID format value.
  * @param payerEmail customer’s email. String up to 256 characters.
  * @param cardNumber the credit card number.
- * @param callback the [AkuratecoGetTransactionDetailsCallback].
+ * @param callback the [ExpressPayGetTransactionDetailsCallback].
  */
 func execute(transactionId: String,
              payerEmail: String,
              cardNumber: String,
-             callback: @escaping AkuratecoGetTransactionDetailsCallback) -> URLSessionDataTask
+             callback: @escaping ExpressPayGetTransactionDetailsCallback) -> URLSessionDataTask
 ```
 
 2. The GET_TRANS_DETAILS Adapter operation method based on the hash data:
@@ -29,17 +29,17 @@ func execute(transactionId: String,
 /**
  * @param transactionId transaction ID in the Payment Platform. UUID format value.
  * @param hash special signature to validate your request to payment platform.
- * @param callback the [AkuratecoGetTransactionDetailsCallback].
+ * @param callback the [ExpressPayGetTransactionDetailsCallback].
  */
 func execute(transactionId: String,
              hash: String,
-             callback: @escaping AkuratecoGetTransactionDetailsCallback) -> URLSessionDataTask
+             callback: @escaping ExpressPayGetTransactionDetailsCallback) -> URLSessionDataTask
 ```
  
-3. The `AkuratecoGetTransactionDetailsCallback` results:
+3. The `ExpressPayGetTransactionDetailsCallback` results:
 
 | Result | Description |
 |-|-|
-| `AkuratecoGetTransactionDetailsResult.success` | success result. |
+| `ExpressPayGetTransactionDetailsResult.success` | success result. |
 
 #### [Go to RECURRING_SALE](https://github.com/akurateco/akurateco-ios-sdk/wiki/RECURRING_SALE)
