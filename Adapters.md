@@ -21,11 +21,11 @@ This is the list of all possible ExpressPay iOS SDK Adapters:
 
 | Adapter | Description |
 |-|-|
-| [`ExpressPaySaleAdapter`](https://github.com/akurateco/akurateco-ios-sdk/wiki/SALE) | Creates SALE or AUTH transaction |
-| [`ExpressPayCaptureAdapter`](https://github.com/akurateco/akurateco-ios-sdk/wiki/CAPTURE) | Creates CAPTURE transaction |
-| [`ExpressPayCreditvoidAdapter`](https://github.com/akurateco/akurateco-ios-sdk/wiki/CREDITVOID) | Creates REVERSAL or REFUND transaction |
-| [`ExpressPayGetTransactionStatusAdapter`](https://github.com/akurateco/akurateco-ios-sdk/wiki/GET_TRANS_STATUS) | Gets status of the transaction in Payment Platform |
-| [`ExpressPayGetTransactionDetailsAdapter`](https://github.com/akurateco/akurateco-ios-sdk/wiki/GET_TRANS_DETAILS) | Gets details of the order from Payment platform |
-| [`ExpressPayRecurringSaleAdapter`](https://github.com/akurateco/akurateco-ios-sdk/wiki/RECURRING_SALE) | Creates SALE or AUTH transaction using previously used cardholder data |
+| [`ExpressPaySaleAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk/wiki/SALE) | Creates SALE or AUTH transaction |
+| [`ExpressPayCaptureAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk/wiki/CAPTURE) | Creates CAPTURE transaction |
+| [`ExpressPayCreditvoidAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk/wiki/CREDITVOID) | Creates REVERSAL or REFUND transaction |
+| [`ExpressPayGetTransactionStatusAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk/wiki/GET_TRANS_STATUS) | Gets status of the transaction in Payment Platform |
+| [`ExpressPayGetTransactionDetailsAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk/wiki/GET_TRANS_DETAILS) | Gets details of the order from Payment platform |
+| [`ExpressPayRecurringSaleAdapter`](https://github.com/ExpresspaySa/expresspay-ios-sdk/wiki/RECURRING_SALE) | Creates SALE or AUTH transaction using previously used cardholder data |
 
-#### [Go to Models](https://github.com/akurateco/akurateco-ios-sdk/wiki/Models)
+#### [Go to Models](https://github.com/ExpresspaySa/expresspay-ios-sdk/wiki/Models)

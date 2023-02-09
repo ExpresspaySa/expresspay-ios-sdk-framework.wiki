@@ -1,8 +1,6 @@
-![](https://github.com/akurateco/akurateco-ios-sdk/blob/main/media/footer.jpg)
+Website: https://expresspay.sa  
+Phone: [+966920033633](tel:+966920033633)  
+Email: [sale@expresspay.sa](mailto:sale@expresspay.sa)  
+Address: ExpressPay, Olaya Street, Riyadh, Saudi Arabia
 
-Website: https://akurateco.com  
-Phone: [+31-638-7642-70](tel:31638764270)  
-Email: [admin@akurateco.com](mailto:admin@akurateco.com)  
-Address: ExpressPay BV, Kingsfordweg 151, 1043 GR Amsterdam, The Netherlands  
-
-© 2014 - 2021 ExpressPay. All rights reserved.
+© 2023 - 2024 ExpressPay. All rights reserved.
