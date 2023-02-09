@@ -4,7 +4,7 @@ This page describes the ExpressPay iOS SDK GET_TRANS_STATUS Adapter.
 
 Gets order status from Payment Platform.
 
-![](https://github.com/ExpresspaySa/expresspay-ios-sdk/blob/main/master/get-trans-status.gif)
+![](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/blob/main/master/get-trans-status.gif)
 
 ## GET_TRANS_STATUS
 
@@ -42,4 +42,4 @@ func execute(transactionId: String,
 |-|-|
 | `ExpressPayGetTransactionStatusResult.success` | success result. |
 
-#### [Go to GET_TRANS_DETAILS](https://github.com/ExpresspaySa/expresspay-ios-sdk/wiki/GET_TRANS_DETAILS)
+#### [Go to GET_TRANS_DETAILS](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/wiki/GET_TRANS_DETAILS)
