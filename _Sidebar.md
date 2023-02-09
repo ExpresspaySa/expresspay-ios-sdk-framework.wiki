@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://expresspay.sa">
-      <img src="https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/blob/main/master/header.jpg" alt="ExpressPay"/>
+      <img src="https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/header.jpg" alt="ExpressPay"/>
   </a>
 </p>
 

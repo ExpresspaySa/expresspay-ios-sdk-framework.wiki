@@ -6,7 +6,7 @@ CAPTURE request is used to submit previously authorized transaction (created by 
 
 Hold funds will be transferred to Merchants account. 
 
-![](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/blob/main/master/capture.gif)
+![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/capture.gif)
 
 ## CAPTURE
 

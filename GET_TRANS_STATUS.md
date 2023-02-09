@@ -4,7 +4,7 @@ This page describes the ExpressPay iOS SDK GET_TRANS_STATUS Adapter.
 
 Gets order status from Payment Platform.
 
-![](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/blob/main/master/get-trans-status.gif)
+![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/get-trans-status.gif)
 
 ## GET_TRANS_STATUS
 

@@ -13,7 +13,7 @@ If you want to make AUTH transaction, you need to use parameter auth with value 
 
 If you want to send a payment for the specific sub-account (channel), you need to use channel_id, that specified in your Payment Platform account settings. 
 
-![](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/blob/main/master/sale.gif)
+![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/sale.gif)
 
 ## SALE
 

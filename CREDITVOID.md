@@ -8,7 +8,7 @@ CREDITVOID request is used to complete both REFUND and REVERSAL transactions:
 - REFUND transaction is used to return funds to card account, previously submitted by SALE or CAPTURE transactions.  
   
 
-![](https://github.com/ExpresspaySa/expresspay-ios-sdk-framework/blob/main/master/creditvoid.gif)
+![](https://github.com/ExpresspaySa/expresspay-android-sdk/blob/master/media/creditvoid.gif)
 
 ## CREDITVOID 
 
